@@ -50,7 +50,7 @@ Retrieval Engine ──► Relevant Syllabus Chunks
 - **Backend** — Python (Flask / FastAPI)
 - **LLM** — LLaMA 3 via [Groq API](https://console.groq.com/)
 - **Architecture** — RAG (Retrieval-Augmented Generation)
-- **Deployment** — Docker + Google Cloud Run *(planned)*
+- **Deployment** — Docker + Netlify
 
 ---
 
